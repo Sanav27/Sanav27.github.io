@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sanchit Yadav — Python & Full Stack Developer. Final-year CSE student building end-to-end software solutions.">
+    <title>Sanchit Yadav | Python & Full Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>SY<span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-badge" data-animate="fade-up">
+                <span class="badge-dot"></span>
+                Available for opportunities
+            </div>
+            <h1 class="hero-title" data-animate="fade-up" data-delay="100">
+                Hi, I'm <span class="gradient-text">Sanchit Yadav</span>
+            </h1>
+            <p class="hero-subtitle" data-animate="fade-up" data-delay="200">
+                <span class="typewriter" id="typewriter"></span><span class="cursor">|</span>
+            </p>
+            <p class="hero-description" data-animate="fade-up" data-delay="300">
+                Final-year CSE student with a strong foundation in Python, web development,
+                SQL databases, and API integration. Building end-to-end software solutions.
+            </p>
+            <div class="hero-actions" data-animate="fade-up" data-delay="400">
+                <a href="#projects" class="btn btn-primary">
+                    <span>View My Work</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17l9.2-9.2M17 17V7.8H7.8"/></svg>
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                    <span>Get In Touch</span>
+                </a>
+            </div>
+            <div class="hero-stats" data-animate="fade-up" data-delay="500">
+                <div class="stat">
+                    <span class="stat-number" data-count="3">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Projects Built</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="5">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Tech Skills</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">2026</span>
+                    <span class="stat-label">Expected Grad</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator" data-animate="fade-up" data-delay="600">
+            <div class="mouse">
+                <div class="mouse-wheel"></div>
+            </div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">01 — About Me</span>
+                <h2 class="section-title">Passionate about building<br><span class="gradient-text">meaningful software</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text" data-animate="fade-up" data-delay="100">
+                    <p>
+                        I'm a final-year Computer Science student at <strong>Babu Banarasi Das Engineering College</strong>, 
+                        driven by a deep passion for creating software that solves real-world problems. From automating 
+                        tedious workflows to building intelligent desktop assistants, I thrive on turning ideas into 
+                        functional, polished applications.
+                    </p>
+                    <p>
+                        My expertise spans across <strong>Python development</strong>, <strong>web technologies</strong>, 
+                        and <strong>API integrations</strong>. I believe in writing clean, efficient code and constantly 
+                        pushing myself to learn new technologies and best practices.
+                    </p>
+                    <p>
+                        When I'm not coding, I'm exploring new frameworks, contributing to projects, and sharpening 
+                        my problem-solving skills through data structures and algorithms.
+                    </p>
+                </div>
+                <div class="about-info-cards" data-animate="fade-up" data-delay="200">
+                    <div class="info-card">
+                        <div class="info-card-icon">📍</div>
+                        <div>
+                            <span class="info-card-label">Location</span>
+                            <span class="info-card-value">Lucknow, Uttar Pradesh, India</span>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-card-icon">🎓</div>
+                        <div>
+                            <span class="info-card-label">Education</span>
+                            <span class="info-card-value">B.Tech CSE — Class of 2026</span>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-card-icon">💼</div>
+                        <div>
+                            <span class="info-card-label">Role</span>
+                            <span class="info-card-value">Python & Full Stack Developer</span>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-card-icon">🌐</div>
+                        <div>
+                            <span class="info-card-label">Languages</span>
+                            <span class="info-card-value">Hindi (Native) · English (Professional)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="skills">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">02 — Skills</span>
+                <h2 class="section-title">My <span class="gradient-text">technical toolkit</span></h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category" data-animate="fade-up" data-delay="100">
+                    <h3 class="skill-category-title">
+                        <span class="skill-icon">⚡</span>
+                        Technical Skills
+                    </h3>
+                    <div class="skill-items">
+                        <div class="skill-chip">
+                            <span class="skill-chip-dot" style="background: #3776ab;"></span>
+                            Python
+                        </div>
+                        <div class="skill-chip">
+                            <span class="skill-chip-dot" style="background: #e34f26;"></span>
+                            HTML
+                        </div>
+                        <div class="skill-chip">
+                            <span class="skill-chip-dot" style="background: #1572b6;"></span>
+                            CSS
+                        </div>
+                        <div class="skill-chip">
+                            <span class="skill-chip-dot" style="background: #4479a1;"></span>
+                            SQL
+                        </div>
+                        <div class="skill-chip">
+                            <span class="skill-chip-dot" style="background: #10a37f;"></span>
+                            API Integration
+                        </div>
+                        <div class="skill-chip">
+                            <span class="skill-chip-dot" style="background: #ff6f00;"></span>
+                            Selenium
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category" data-animate="fade-up" data-delay="200">
+                    <h3 class="skill-category-title">
+                        <span class="skill-icon">🧠</span>
+                        Soft Skills
+                    </h3>
+                    <div class="skill-items">
+                        <div class="skill-chip">
+                            <span class="skill-chip-dot" style="background: #8b5cf6;"></span>
+                            Problem Solving
+                        </div>
+                        <div class="skill-chip">
+                            <span class="skill-chip-dot" style="background: #06b6d4;"></span>
+                            Analytical Thinking
+                        </div>
+                        <div class="skill-chip">
+                            <span class="skill-chip-dot" style="background: #f59e0b;"></span>
+                            Team Collaboration
+                        </div>
+                        <div class="skill-chip">
+                            <span class="skill-chip-dot" style="background: #ec4899;"></span>
+                            Technical Communication
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category" data-animate="fade-up" data-delay="300">
+                    <h3 class="skill-category-title">
+                        <span class="skill-icon">🛠️</span>
+                        Libraries & Tools
+                    </h3>
+                    <div class="skill-items">
+                        <div class="skill-chip">
+                            <span class="skill-chip-dot" style="background: #3776ab;"></span>
+                            Pyttsx3
+                        </div>
+                        <div class="skill-chip">
+                            <span class="skill-chip-dot" style="background: #4caf50;"></span>
+                            SpeechRecognition
+                        </div>
+                        <div class="skill-chip">
+                            <span class="skill-chip-dot" style="background: #10a37f;"></span>
+                            OpenAI API
+                        </div>
+                        <div class="skill-chip">
+                            <span class="skill-chip-dot" style="background: #0078d4;"></span>
+                            Winotify
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">03 — Projects</span>
+                <h2 class="section-title">Things I've <span class="gradient-text">built</span></h2>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-animate="fade-up" data-delay="100">
+                    <div class="project-card-header">
+                        <div class="project-icon">🤖</div>
+                        <div class="project-links">
+                            <span class="project-badge">Featured</span>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Jarvis AI Desktop Assistant</h3>
+                    <p class="project-role">Solo Developer</p>
+                    <p class="project-description">
+                        A voice-activated virtual assistant that automates daily tasks — launching applications, 
+                        sending emails, and performing web searches. Features high-accuracy voice-to-text with 
+                        sub-second response time and OpenAI-powered intelligent responses.
+                    </p>
+                    <ul class="project-highlights">
+                        <li>Voice-activated with sub-second response time</li>
+                        <li>Custom intent-recognition for system commands</li>
+                        <li>OpenAI API for generative responses</li>
+                        <li>End-to-end REST API integration</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Pyttsx3</span>
+                        <span class="tech-tag">SpeechRecognition</span>
+                        <span class="tech-tag">Selenium</span>
+                        <span class="tech-tag">OpenAI API</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-animate="fade-up" data-delay="200">
+                    <div class="project-card-header">
+                        <div class="project-icon">🔔</div>
+                        <div class="project-links">
+                            <span class="project-badge">Utility</span>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Desktop Health Notifier</h3>
+                    <p class="project-role">Python Developer</p>
+                    <p class="project-description">
+                        A background utility that automates health-centric Windows toast notifications, 
+                        reducing sedentary work risks for developers. Delivers native Windows alerts with 
+                        precise hydration and posture reminder scheduling.
+                    </p>
+                    <ul class="project-highlights">
+                        <li>Automated health-centric toast notifications</li>
+                        <li>Native Windows alerts via Winotify</li>
+                        <li>Optimised for zero CPU performance impact</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Winotify</span>
+                        <span class="tech-tag">Time Module</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-animate="fade-up" data-delay="300">
+                    <div class="project-card-header">
+                        <div class="project-icon">📂</div>
+                        <div class="project-links">
+                            <span class="project-badge">Automation</span>
+                        </div>
+                    </div>
+                    <h3 class="project-title">File Management Automation Tool</h3>
+                    <p class="project-role">Python Developer</p>
+                    <p class="project-description">
+                        A Python tool engineered to eliminate critical manual bottlenecks in repetitive 
+                        file-management workflows, applying structured problem-solving and clean code principles. 
+                        Achieved dramatic time savings with ROI-driven engineering thinking.
+                    </p>
+                    <ul class="project-highlights">
+                        <li>90% reduction in file-management task time</li>
+                        <li>Structured problem-solving approach</li>
+                        <li>Clean code principles throughout</li>
+                    </ul>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section section-alt" id="education">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">04 — Education</span>
+                <h2 class="section-title">Academic <span class="gradient-text">journey</span></h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item" data-animate="fade-up" data-delay="100">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2022 — 2026 (Expected)</div>
+                        <h3 class="timeline-title">Bachelor of Technology — Computer Science & Engineering</h3>
+                        <p class="timeline-institution">Babu Banarasi Das Engineering College</p>
+                        <p class="timeline-description">
+                            Pursuing B.Tech in Computer Science with focus on software development, 
+                            data structures & algorithms, and full-stack technologies.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-animate="fade-up" data-delay="200">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2022</div>
+                        <h3 class="timeline-title">Class XII — Senior Secondary</h3>
+                        <p class="timeline-institution">Kendriya Vidyalaya AMC Lucknow</p>
+                        <p class="timeline-description">
+                            Completed senior secondary education, building a strong academic foundation 
+                            that sparked interest in computer science and technology.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">05 — Contact</span>
+                <h2 class="section-title">Let's work <span class="gradient-text">together</span></h2>
+                <p class="section-subtitle">
+                    I'm currently looking for opportunities. Whether you have a question or just want to say hi, 
+                    my inbox is always open!
+                </p>
+            </div>
+            <div class="contact-grid">
+                <a href="mailto:san20042704@gmail.com" class="contact-card" data-animate="fade-up" data-delay="100" id="contact-email">
+                    <div class="contact-card-icon">📧</div>
+                    <h3 class="contact-card-title">Email</h3>
+                    <p class="contact-card-value">san20042704@gmail.com</p>
+                    <span class="contact-card-action">Send an email →</span>
+                </a>
+                <a href="tel:+918112724687" class="contact-card" data-animate="fade-up" data-delay="200" id="contact-phone">
+                    <div class="contact-card-icon">📞</div>
+                    <h3 class="contact-card-title">Phone</h3>
+                    <p class="contact-card-value">+91 8112724687</p>
+                    <span class="contact-card-action">Give me a call →</span>
+                </a>
+                <div class="contact-card" data-animate="fade-up" data-delay="300" id="contact-location">
+                    <div class="contact-card-icon">📍</div>
+                    <h3 class="contact-card-title">Location</h3>
+                    <p class="contact-card-value">Lucknow, Uttar Pradesh</p>
+                    <span class="contact-card-action">India</span>
+                </div>
+            </div>
+            <div class="contact-cta" data-animate="fade-up" data-delay="400">
+                <a href="mailto:san20042704@gmail.com" class="btn btn-primary btn-large" id="contact-cta-btn">
+                    <span>Say Hello 👋</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <a href="#hero" class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>SY<span class="logo-bracket">/&gt;</span>
+                </a>
+                <p class="footer-text">Designed & Built by Sanchit Yadav</p>
+                <p class="footer-copyright">© 2026 All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
